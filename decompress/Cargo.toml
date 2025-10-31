@@ -1,0 +1,16 @@
+[package]
+name = "lz-decompress"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "lz77"
+path = "lz77.rs"
+
+[[bin]]
+name = "lz78"
+path = "lz78.rs"
+
+[dependencies]
+regex = "1.10"
+
